@@ -1,0 +1,21 @@
+# Private Trainingsdaten
+/data/
+
+# Server-Konfiguration und Zugangsdaten
+.htaccess
+.htpasswd
+.env
+.env.*
+
+# Backups und Logs
+*.bak
+*.log
+
+# Temporäre Debug-Dateien
+debug-*.php
+
+
+# Legacy and temporary files
+__auth-check.php
+index.phpSAVE
+/save.php
